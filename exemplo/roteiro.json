@@ -1,0 +1,184 @@
+{
+ "titulo": "A mulher que não conseguia parar de dançar",
+ "idioma": "pt",
+ "inicio": 0.1,
+ "cauda": 1.6,
+ "eleven": {
+  "voz_id": "COLOQUE_AQUI_A_VOZ_ESCOLHIDA"
+ },
+ "grupos": [
+  [
+   "f01",
+   "f02"
+  ],
+  [
+   "f03",
+   "f04"
+  ],
+  [
+   "f05"
+  ],
+  [
+   "f06",
+   "f07"
+  ],
+  [
+   "f08",
+   "f09"
+  ],
+  [
+   "f10"
+  ],
+  [
+   "f11",
+   "f12"
+  ],
+  [
+   "f13"
+  ],
+  [
+   "f14"
+  ]
+ ],
+ "falas": [
+  {
+   "id": "f01",
+   "fala": "Essa mulher começou a dançar na rua… e não conseguia mais parar!",
+   "ler": "[amazed, gossiping] Essa mulher começou a dançar na rua… [laughing] e não conseguia mais parar!",
+   "pausa": 0.12,
+   "destaque": [
+    "dançar",
+    "parar"
+   ]
+  },
+  {
+   "id": "f02",
+   "fala": "É sério! Aconteceu em mil quinhentos e dezoito.",
+   "ler": "[laughing] É sério! [storytelling] Aconteceu em mil quinhentos e dezoito.",
+   "pausa": 0.12,
+   "destaque": [
+    "sério"
+   ]
+  },
+  {
+   "id": "f03",
+   "fala": "Estrasburgo, verão. A dona Troffea sai de casa… e dança. Sem música, sem festa, sem motivo!",
+   "ler": "[storytelling, warm] Estrasburgo, verão. A dona Troffea sai de casa… [curious] e dança. [amused] Sem música, sem festa, sem motivo!",
+   "pausa": 0.12,
+   "destaque": [
+    "Troffea",
+    "motivo"
+   ]
+  },
+  {
+   "id": "f04",
+   "fala": "O marido mandou parar. Ela dançou por dias!",
+   "ler": "[stern] O marido mandou parar. [laughing] Ela dançou por dias!",
+   "pausa": 0.12,
+   "destaque": [
+    "marido",
+    "dias"
+   ]
+  },
+  {
+   "id": "f05",
+   "fala": "Numa semana, já eram mais de trinta. Em um mês… falam em quatrocentas pessoas!",
+   "ler": "[gossiping] Numa semana, já eram mais de trinta. [building up] Em um mês… [shocked] falam em quatrocentas pessoas!",
+   "pausa": 0.14,
+   "destaque": [
+    "trinta",
+    "quatrocentas"
+   ]
+  },
+  {
+   "id": "f06",
+   "fala": "A prefeitura chamou os médicos. O diagnóstico? Sangue quente demais!",
+   "ler": "[serious] A prefeitura chamou os médicos. [pompous] O diagnóstico? [deadpan] Sangue quente demais!",
+   "pausa": 0.12,
+   "destaque": [
+    "médicos",
+    "quente"
+   ]
+  },
+  {
+   "id": "f07",
+   "fala": "E o remédio… era dançar mais!",
+   "ler": "[whispering, mischievous] E o remédio… [laughing] era dançar mais!",
+   "pausa": 0.14,
+   "destaque": [
+    "remédio",
+    "mais"
+   ]
+  },
+  {
+   "id": "f08",
+   "fala": "Aí montaram palco na feira… e contrataram uma banda!",
+   "ler": "[excited] Aí montaram palco na feira… [laughing] e contrataram uma banda!",
+   "pausa": 0.12,
+   "destaque": [
+    "palco",
+    "banda"
+   ]
+  },
+  {
+   "id": "f09",
+   "fala": "Adivinha? Quem tava só olhando… caiu na dança também!",
+   "ler": "[playful] Adivinha? [suspenseful] Quem tava só olhando… [laughing] caiu na dança também!",
+   "pausa": 0.14,
+   "destaque": [
+    "olhando",
+    "também"
+   ]
+  },
+  {
+   "id": "f10",
+   "fala": "Aí bateu o desespero. Derrubaram o palco, proibiram a música… e botaram os piores numa carroça!",
+   "ler": "[dramatic] Aí bateu o desespero. [determined] Derrubaram o palco, proibiram a música… [amazed] e botaram os piores numa carroça!",
+   "pausa": 0.12,
+   "destaque": [
+    "proibiram",
+    "carroça"
+   ]
+  },
+  {
+   "id": "f11",
+   "fala": "Três dias de viagem, até um santuário. Lá, ganharam sapatos vermelhos… com água benta!",
+   "ler": "[storytelling] Três dias de viagem, até um santuário. [mysterious] Lá, ganharam sapatos vermelhos… [amused] com água benta!",
+   "pausa": 0.12,
+   "destaque": [
+    "sapatos",
+    "vermelhos"
+   ]
+  },
+  {
+   "id": "f12",
+   "fala": "E não é que a dança foi parando?",
+   "ler": "[amazed] E não é que a dança foi parando?",
+   "pausa": 0.14,
+   "destaque": [
+    "parando"
+   ]
+  },
+  {
+   "id": "f13",
+   "fala": "Por que aconteceu? Ninguém sabe ao certo. O palpite mais aceito: muita fome, muito medo… e o corpo surtou.",
+   "ler": "[curious] Por que aconteceu? [calm] Ninguém sabe ao certo. [thoughtful] O palpite mais aceito: muita fome, muito medo… [soft] e o corpo surtou.",
+   "pausa": 0.16,
+   "destaque": [
+    "fome",
+    "medo",
+    "surtou"
+   ]
+  },
+  {
+   "id": "f14",
+   "fala": "E você: ficava só olhando… ou caía na dança?",
+   "ler": "[playful, curious] E você: ficava só olhando… [laughing, teasing] ou caía na dança?",
+   "pausa": 0.1,
+   "destaque": [
+    "olhando",
+    "dança"
+   ]
+  }
+ ]
+}

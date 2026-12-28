@@ -1,0 +1,12 @@
+#!/bin/zsh
+# m <programa> <argumentos>: roda qualquer programa do motor com o Python certo.   m pecas <pasta> · m montagem <pasta> · m montar <pasta> · m fecha <pasta> <nome>
+export MOTOR="${0:A:h}"; CASA="${MOTOR_CASA:-$HOME/.motor-historias}"; PY="${MOTOR_PYTHON:-$(cat "$CASA/python" 2>/dev/null)}"; [[ -x "$PY" ]] || { echo "falta preparar: $MOTOR/preparar.sh"; exit 1 }
+c=$1; shift; r() { "$PY" -B "$MOTOR/$1.py" "${@:2}" }
+case $c in
+  pecas|montagem) d="$1"; shift; "$PY" -B "$d/$c.py" "$@";;
+  folhas) d="$1"; o="$2"; n=${3:-9}; ids=($("$PY" -c "import json,sys;print(*[p['id'] for p in json.load(open(sys.argv[1]+'/montagem.json'))['planos']])" "$d")); i=0
+    while (( i * n < ${#ids} )); do g=(${ids[$((i*n+1)),$((i*n+n))]}); r ver_planos "$d" "$o$i.jpg" ${(j:,:)g} --em .12,.55,.94 --largura 230 & i=$((i+1)); (( i % 3 == 0 )) && wait; done; wait;;
+  fecha) d="$1"; v="$2"; mkdir -p "$d/saida"; t="$d/saida/.fechando"; [[ -f "$t" ]] && kill -0 $(cat "$t") 2>/dev/null && { echo "PAREI: já existe uma montagem desta pasta rodando (processo $(cat "$t"))"; exit 1 }; echo $$ > "$t"; "$PY" -B "$d/montagem.py" && r montar "$d" && r som "$d" && { r exportar "$d" $v.mp4 & r exportar "$d" $v-leve.mp4 --leve & wait; } && r acabamento "$d" $v.mp4 && r conferir "$d" $v.mp4;;
+  regua) (cd "$1" && "$PY" -B "$MOTOR/apoio/regua.py" "${@:2}");;
+  *) r "$c" "$@";;
+esac
